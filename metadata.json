@@ -1,0 +1,6 @@
+{
+  "name": "Sentinel Uganda",
+  "description": "AI-Powered Operations & Intelligence Platform for Ugandan organizations, integrating ERP insights, vehicle fleet tracking, corruption leakage alerts, and predictive human resources stats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
